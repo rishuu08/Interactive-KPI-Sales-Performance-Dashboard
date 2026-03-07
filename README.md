@@ -16,8 +16,7 @@ Sales vs profit relationship across product categories
 The goal is to help identify high-performing markets, profitable product categories, and sales patterns.
 
 📈 Dashboard Visualizations:
-
-🌍 Profit Distribution Across Countries-
+ Profit Distribution Across Countries-
 Displays global profit performance using a geographic map.
 
 Insights-
